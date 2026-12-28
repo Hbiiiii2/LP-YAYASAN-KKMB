@@ -1,0 +1,51 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: lp-yayasan-kkmb:latest
+    container_name: ykkmb-web
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-8080}:80"
+    environment:
+      CI_ENVIRONMENT: ${CI_ENVIRONMENT:-production}
+      app.baseURL: ${APP_BASE_URL:-http://localhost:8080/}
+      database.default.hostname: db
+      database.default.database: ${DB_DATABASE:-ykkmb_db}
+      database.default.username: ${DB_USERNAME:-ykkmb}
+      database.default.password: ${DB_PASSWORD:-ykkmb_secret_2026}
+      database.default.DBDriver: MySQLi
+      database.default.port: 3306
+      encryption.key: ${ENCRYPTION_KEY:-hex2bin:9d8f7e6a5b4c3d2e1f0a9b8c7d6e5f4a9d8f7e6a5b4c3d2e1f0a9b8c7d6e5f4a}
+      DB_WAIT: "true"
+      AUTO_MIGRATE: ${AUTO_MIGRATE:-false}
+    volumes:
+      - ykkmb_uploads:/var/www/html/public/uploads
+      - ykkmb_writable:/var/www/html/writable
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: mysql:8.4
+    container_name: ykkmb-db
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-root_ykkmb_2026}
+      MYSQL_DATABASE: ${DB_DATABASE:-ykkmb_db}
+      MYSQL_USER: ${DB_USERNAME:-ykkmb}
+      MYSQL_PASSWORD: ${DB_PASSWORD:-ykkmb_secret_2026}
+    volumes:
+      - ykkmb_mysql_data:/var/lib/mysql
+      - ./docker/initdb:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-p${DB_ROOT_PASSWORD:-root_ykkmb_2026}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  ykkmb_mysql_data:
+  ykkmb_uploads:
+  ykkmb_writable:

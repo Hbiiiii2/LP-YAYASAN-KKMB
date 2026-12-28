@@ -1,0 +1,189 @@
+/* ==========================================================================
+   YAYASAN KERUKUNAN KELUARGA MUSLIM BSD (YKKMB / KKMB) — DESIGN TOKENS
+   ==========================================================================
+   Style Reference: Modern Institutional Philanthropy (yiim.or.id)
+   Color Palette Source: Official YKKMB / Perguruan Islam Al-Madinah Logo
+     - Emerald Leaf Green (Open-Book Wings):  #2B923F (Deep #165229 / #0B2417)
+     - Dome Steel Blue (Mosque Dome):         #47649E / #6384B7 (Deep #1E355E)
+     - Royal Amethyst (Outer Framing Arch):   #9376AE (Deep #5D4278 / Soft #F5F0FA)
+     - Colonnade Slate Gray (Arch Base):      #8F989F (Hairlines #E3E9E6 / Shadow #D5DADF)
+     - Calligraphy Ink Black:                 #131E18 / #374440
+   Typography: Plus Jakarta Sans (Display & Tabular Metrics), Inter (UI & Body),
+               Georgia (Editorial Impact Story Contrast)
+   ========================================================================== */
+
+:root {
+  /* === 1. Primary Brand Green Scale (Logo Open-Book Wings: #2B923F) === */
+  --ykkmb-green-950: #071a10;
+  --ykkmb-green-900: #0b2417;
+  --ykkmb-green-850: #0e331e;
+  --ykkmb-green-800: #144827;
+  --ykkmb-green-700: #165229;
+  --ykkmb-green-600: #1f7430;
+  --ykkmb-green-500: #2b923f;
+  --ykkmb-green-400: #46ab58;
+  --ykkmb-green-300: #7ee29a;
+  --ykkmb-green-200: #b5eac2;
+  --ykkmb-green-100: #dcf0e1;
+  --ykkmb-green-50: #edf7ef;
+
+  /* === 2. Dome Steel Blue Scale (Logo Mosque Dome: #47649E / #6384B7) === */
+  --ykkmb-blue-950: #0f1b33;
+  --ykkmb-blue-900: #152542;
+  --ykkmb-blue-800: #1e355e;
+  --ykkmb-blue-700: #2f4b7e;
+  --ykkmb-blue-600: #47649e;
+  --ykkmb-blue-500: #6384b7;
+  --ykkmb-blue-200: #c3d4ee;
+  --ykkmb-blue-100: #dce6f5;
+  --ykkmb-blue-50: #eff4fb;
+
+  /* === 3. Royal Amethyst Scale (Logo Outer Arch: #9376AE) === */
+  --ykkmb-purple-900: #241930;
+  --ykkmb-purple-800: #3d2a52;
+  --ykkmb-purple-700: #5d4278;
+  --ykkmb-purple-600: #785b96;
+  --ykkmb-purple-500: #9376ae;
+  --ykkmb-purple-200: #dfcef0;
+  --ykkmb-purple-100: #ebe2f5;
+  --ykkmb-purple-50: #f6f1fa;
+
+  /* === 4. Warm Gold & Status Accents === */
+  --ykkmb-gold-700: #8f6011;
+  --ykkmb-gold-500: #c78d20;
+  --ykkmb-gold-200: #e8c983;
+  --ykkmb-gold-50: #fdf7e7;
+
+  --ykkmb-red-700: #b42318;
+  --ykkmb-red-100: #fee4e2;
+  --ykkmb-red-50: #fef3f2;
+
+  /* === 5. Colonnade Slate & Neutral Ink Scale (Logo Arch Base: #8F989F) === */
+  --ykkmb-ink-950: #131e18;
+  --ykkmb-ink-900: #172320;
+  --ykkmb-ink-700: #374440;
+  --ykkmb-ink-600: #4a5753;
+  --ykkmb-ink-500: #5b6763;
+  --ykkmb-slate-400: #8f989f;
+  --ykkmb-slate-300: #c4cdd2;
+  --ykkmb-border-shadow: #d5dadf;
+  --ykkmb-border: #e3e9e6;
+  --ykkmb-border-soft: #e9efec;
+  --ykkmb-surface-alt: #f5f7f6;
+  --ykkmb-surface: #ffffff;
+
+  /* === 6. Semantic Surface & Text Tokens === */
+  --color-canvas: var(--ykkmb-surface);
+  --color-surface-subtle: var(--ykkmb-surface-alt);
+  --color-surface-card: var(--ykkmb-surface);
+  --color-text: var(--ykkmb-ink-950);
+  --color-text-body: var(--ykkmb-ink-700);
+  --color-text-muted: var(--ykkmb-ink-500);
+  --color-text-emphasis: var(--ykkmb-green-700);
+  --color-on-dark: #ffffff;
+  --color-on-dark-muted: rgba(255, 255, 255, 0.84);
+  --color-on-dark-soft: #cfd8d3;
+  --color-on-dark-line: rgba(255, 255, 255, 0.14);
+
+  /* Compatibility aliases for shared CMS partials / SPMB */
+  --theme_color_primary_default: var(--ykkmb-green-700);
+  --theme_color_primary_emphasis: var(--ykkmb-green-600);
+  --theme_color_primary_deep: var(--ykkmb-green-900);
+  --theme_color_primary_soft: var(--ykkmb-green-50);
+  --theme_color_text_default: var(--ykkmb-ink-950);
+  --theme_color_text_weak: var(--ykkmb-ink-500);
+  --theme_color_surface_canvas: var(--ykkmb-surface);
+  --theme_color_surface_subtle: var(--ykkmb-surface-alt);
+  --theme_color_border_default: var(--ykkmb-border);
+  --theme_color_border_strong: var(--ykkmb-slate-300);
+  --color-primary: var(--ykkmb-green-700);
+  --color-primary-dark: var(--ykkmb-green-800);
+  --color-primary-light: var(--ykkmb-green-50);
+  --color-secondary: var(--ykkmb-blue-600);
+  --color-accent: var(--ykkmb-purple-500);
+  --color-success: var(--ykkmb-green-600);
+  --color-success-bg: var(--ykkmb-green-50);
+  --color-success-border: var(--ykkmb-green-200);
+  --color-error: var(--ykkmb-red-700);
+  --color-error-bg: var(--ykkmb-red-50);
+  --color-error-border: var(--ykkmb-red-100);
+  --color-warning: var(--ykkmb-gold-700);
+  --color-warning-bg: var(--ykkmb-gold-50);
+  --color-warning-border: var(--ykkmb-gold-200);
+
+  /* === 7. Hero Slide Scrim & Glass Tokens === */
+  --hero-slide-1-base: #10321d;
+  --hero-slide-1-accent: var(--ykkmb-green-200);
+  --hero-slide-1-ink: #0c2616;
+  --hero-slide-1-scrim: linear-gradient(90deg, rgba(13, 39, 23, 0.92) 0%, rgba(16, 50, 29, 0.74) 50%, rgba(16, 50, 29, 0.22) 100%);
+
+  --hero-slide-2-base: #152542;
+  --hero-slide-2-accent: var(--ykkmb-gold-200);
+  --hero-slide-2-ink: #172338;
+  --hero-slide-2-scrim: linear-gradient(90deg, rgba(18, 33, 60, 0.92) 0%, rgba(25, 45, 80, 0.72) 50%, rgba(25, 45, 80, 0.20) 100%);
+
+  --hero-slide-3-base: #241930;
+  --hero-slide-3-accent: var(--ykkmb-purple-200);
+  --hero-slide-3-ink: #1f142b;
+  --hero-slide-3-scrim: linear-gradient(90deg, rgba(31, 21, 43, 0.92) 0%, rgba(44, 30, 60, 0.72) 50%, rgba(44, 30, 60, 0.22) 100%);
+
+  --hero-glass-bg: rgba(13, 28, 20, 0.62);
+  --hero-glass-card: rgba(13, 28, 20, 0.72);
+  --hero-glass-border: rgba(255, 255, 255, 0.18);
+  --hero-pill-bar: rgba(12, 26, 18, 0.86);
+
+  /* === 8. Typography System (yiim.or.id Pairing) === */
+  --font-display: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-editorial: Georgia, "Times New Roman", serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --text-2xs: 0.625rem;   /* 10px — card micro category & date */
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 1rem;      /* 16px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.25rem;     /* 20px */
+  --text-2xl: 1.5rem;     /* 24px */
+  --text-3xl: 1.875rem;   /* 30px */
+  --text-4xl: 2.25rem;    /* 36px */
+
+  /* === 9. Layout & Spacing Scale === */
+  --container-max: 1260px;
+  --container-narrow: 860px;
+  --gutter: 1.5rem;
+  --section-py: 3.5rem;   /* ~56px matching yiim.or.id 50px breathable rhythm */
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  /* === 10. Geometry / Radius Scale (yiim.or.id Exact Hierarchy) === */
+  --radius-xs: 4px;       /* Pre-footer solid CTA */
+  --radius-sm: 8px;       /* News cards, credentials, publication mockup, values pill bar */
+  --radius-md: 10px;      /* Pillar cards, secondary outline buttons */
+  --radius-lg: 12px;      /* Hero stat cards, values icon boxes, mega-menu cards */
+  --radius-xl: 18px;      /* Featured story card, hero float card */
+  --radius-2xl: 24px;     /* About / Siapa Kami rounded photo frame */
+  --radius-pill: 999px;   /* Hero CTAs, nav control pill, filter chips */
+
+  /* === 11. Elevation Shadows (Crisp Micro-Shadow System) === */
+  --shadow-card: 1px 1px 3px 0px var(--ykkmb-border-shadow);
+  --shadow-card-strong: 1px 1px 3px 1px var(--ykkmb-border-shadow);
+  --shadow-card-hover: 0 12px 26px -10px rgba(19, 30, 24, 0.14), 0 2px 6px rgba(19, 30, 24, 0.06);
+  --shadow-glass: 0 18px 36px rgba(0, 0, 0, 0.26);
+  --shadow-megamenu: 0 24px 50px -18px rgba(19, 30, 24, 0.18);
+  --shadow-header: 0 4px 18px -6px rgba(19, 30, 24, 0.08);
+  --focus-ring: 0 0 0 3px rgba(43, 146, 63, 0.28);
+
+  /* === 12. Functional Motion === */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --t-fast: 150ms var(--ease-out);
+  --t-base: 220ms var(--ease-out);
+}

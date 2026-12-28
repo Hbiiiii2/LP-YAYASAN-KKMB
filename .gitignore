@@ -1,0 +1,42 @@
+# Environment
+.env
+
+# Composer dependencies
+/vendor/
+
+# Node dependencies
+/node_modules/
+
+# Local AI agent helpers
+/.agents/
+
+# Writable runtime files
+/writable/cache/*
+!/writable/cache/index.html
+/writable/debugbar/*
+!/writable/debugbar/index.html
+/writable/logs/*
+!/writable/logs/index.html
+/writable/session/*
+!/writable/session/index.html
+/writable/uploads/*
+!/writable/uploads/index.html
+
+# User-uploaded runtime files (keep repo clean & privacy-safe)
+/public/uploads/spmb/*
+/public/uploads/about/*
+/public/uploads/news/*
+/public/uploads/principal/*
+/public/uploads/gallery/*
+/public/uploads/programs/*
+/public/uploads/teachers/*
+
+# Testing & Build
+.phpunit.result.cache
+/build/logs/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
